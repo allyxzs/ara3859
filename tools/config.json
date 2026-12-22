@@ -1,0 +1,33 @@
+{
+ "n": 3859,
+ "name": "Visual Schedule Guide",
+ "function": "interactive guide to visual routines good practices with examples and frequently asked questions",
+ "palette": "#93c5fd",
+ "layout": "grid",
+ "port": 38590,
+ "defaults": [
+  9.0,
+  36.0,
+  20.0,
+  10.0
+ ],
+ "result": [
+  324.0,
+  39.0,
+  1.11,
+  5.4
+ ],
+ "inputs": [
+  "Guide topics",
+  "Minutes per topic",
+  "Frequently asked questions",
+  "Worked examples"
+ ],
+ "outputs": [
+  "Reading time (min)",
+  "Topics + FAQs + examples",
+  "Examples per topic",
+  "Reading time (hours)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"22\" width=\"40\" height=\"52\" rx=\"5\" fill=\"#93c5fd\"/><rect x=\"64\" y=\"40\" width=\"40\" height=\"52\" rx=\"5\" fill=\"#93c5fd\" opacity=\".65\"/><path d=\"M24 96 H96\" stroke=\"#93c5fd\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
